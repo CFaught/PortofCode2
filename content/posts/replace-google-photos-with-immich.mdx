@@ -1,0 +1,27 @@
+---
+title: "Replace Google Photos With Immich"
+description: "Create a private photo backup system using an inexpensive home server."
+date: "2026-07-17"
+updated: "2026-07-20"
+category: "Subscription Replacements"
+tags: [Immich, Photos, Docker]
+draft: false
+---
+
+Immich is a self-hosted photo and video manager with mobile backup, search, albums, and a familiar timeline. It can reduce dependence on a cloud photo subscription, but it should not become your only copy.
+
+## Before you begin
+
+You need a Linux machine with Docker, enough disk space for your library, and a separate backup target. Read the current Immich release notes before every upgrade because the project develops quickly.
+
+## A safe migration order
+
+1. Export your original files from your current provider.
+2. Verify that the export opens correctly.
+3. Back up the export to a second location.
+4. Install Immich using its official Compose file.
+5. Upload a small test library before importing everything.
+
+<Tip>Keep your existing cloud library until you have tested uploads, restores, and mobile backup for several weeks.</Tip>
+
+The best migration is deliberately uneventful. Copies first, verification second, deletion much later.

@@ -1,0 +1,40 @@
+---
+title: "What Is Self-Hosting? A Practical Introduction"
+description: "Understand what self-hosting really means, what it costs, and whether it fits your life."
+date: "2026-07-31"
+category: "Self-Hosting"
+tags: [Beginners, Digital Ownership]
+draft: false
+---
+
+Self-hosting means running software on a computer you control. Instead of storing every photo, document, or note exclusively on somebody else’s servers, you operate the service and decide where its data lives.
+
+## What you gain
+
+- Control over your data and update schedule
+- The freedom to move to different hardware
+- Useful technical skills
+- Fewer recurring fees for some services
+
+## What you take on
+
+Control comes with responsibility. You become responsible for updates, security, electricity, and—most importantly—backups. A service running under your desk is not automatically private or reliable.
+
+<Tip>
+Start with one low-risk service. A dashboard or recipe manager is a calmer first project than the only copy of your family photos.
+</Tip>
+
+## A small, sensible setup
+
+An unused laptop is often the best first server. It has a built-in battery backup, uses modest power, and costs nothing. Install Linux, learn a small amount of Docker Compose, and keep the machine accessible only on your home network while you learn.
+
+```yaml
+services:
+  hello:
+    image: nginxdemos/hello
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+```
+
+The right goal is not to replace the entire cloud this weekend. It is to understand one useful part of your digital life and make it more durable.
